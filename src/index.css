@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: radial-gradient(circle at top, rgba(168, 85, 247, 0.14), transparent 30%),
+    linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
+  color: #e2e8f0;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.device-shell {
+  width: min(375px, 100%);
+  min-height: 740px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), #020617);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow: 0 28px 80px rgba(15, 23, 42, 0.45);
+  border-radius: 40px;
+  padding: 28px 22px;
+}
+
+.device-card {
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  border-radius: 32px;
+  padding: 24px;
+  box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.03);
+}
+
+.mobile-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  row-gap: 8px;
+  flex-direction: column;
+  margin-bottom: 24px;
+}
+
+.page-title {
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.form-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.field-label {
+  display: block;
+  margin-bottom: 0.65rem;
+  font-size: 0.95rem;
+  color: #cbd5e1;
+}
+
+.text-input {
+  width: 100%;
+  border-radius: 20px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(15, 23, 42, 0.9);
+  padding: 14px 16px;
+  color: #e2e8f0;
+  font-size: 0.98rem;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: rgba(168, 85, 247, 0.75);
+  box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.16);
+}
+
+.radio-group {
+  display: grid;
+  gap: 10px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #e2e8f0;
+}
+
+.radio-option input {
+  accent-color: #a855f7;
+}
+
+.profile-card {
+  display: grid;
+  gap: 16px;
+  background: rgba(30, 41, 59, 0.92);
+  border-radius: 28px;
+  padding: 22px;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 28px;
+  object-fit: cover;
+  border: 2px solid rgba(168, 85, 247, 0.35);
+}
+
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+}
+
+.meta-item {
+  display: grid;
+  gap: 6px;
+}
+
+.meta-item span {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.meta-item strong {
+  font-size: 1rem;
+  color: #f8fafc;
+}
